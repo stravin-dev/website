@@ -3,4 +3,5 @@ allowBuilds:
   sharp: true
   workerd: true
 overrides:
+  css-what: '>=8.1.0'
   ws: '>=8.23.1'
